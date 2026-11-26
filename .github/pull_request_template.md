@@ -1,0 +1,2 @@
+- [ ] Uses only public information (no opponent hidden deck / hand data)
+- [ ] No game / BepInEx DLLs or match logs included

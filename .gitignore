@@ -1,0 +1,25 @@
+# build output
+bin/
+obj/
+*.user
+.vs/
+.idea/
+
+# game / BepInEx files: never commit these
+libs/*.dll
+libs/*.xml
+*.dll
+*.pdb
+
+# runtime files written by the plugin (they can contain player names and hidden deck order)
+match.log
+*-match.log
+overlay.cfg
+decknames.txt
+stats.txt
+textures.txt
+types_extra.txt
+deckplace.txt
+
+# release packages
+*.zip
